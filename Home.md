@@ -5,6 +5,7 @@ It's a self-built Angular framework, following Tero Parviainen's book [Build You
 
 My related notes will be updated here, in the "note" folder. You can read the "pdf" files directly. If you have any advice, please tell me by issues or email. Thanks :D
 
+[Some summary (written by hand)](https://github.com/markselby9/mark-angular/blob/master/NOTEBOOK/summary.pdf)
 
 ###Production bundles
 
